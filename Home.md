@@ -11,7 +11,7 @@ README에서는 다루지 않은, 다음과 같은 요소들이 기록되어 있
 
 <br>
 
-## 01. 프로젝트 개요
+## 01. 프로젝트 소개
 
 이 프로젝트는 **TypeScript, HTML, TailwindCSS, React**를 사용하여 저희 쇼핑몰, **GreenMate**의 UI/UX 및 각종 기능들을 것을 목표로 합니다.  
 <br>
@@ -20,7 +20,7 @@ README에서는 다루지 않은, 다음과 같은 요소들이 기록되어 있
 <br>
 이를 통해 누구나 반려 식물 문화를 자연스럽게 접하고 즐길 수 있도록 지원합니다.
 
-> [GreenMate 바로가기](https://final-04-4vely.vercel.app/) 
+> [프로젝트 개요]() 
 
 <br>
 
