@@ -53,12 +53,12 @@ README에서는 다루지 않은, 다음과 같은 요소들이 기록되어 있
 
 <h3>👥 팀원 소개</h3>  
 
-| <img src="https://avatars.githubusercontent.com/toosign00" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/u/198023872?v=4" width=200 height=auto> | <img src="https://avatars.githubusercontent.com/u/163831171?v=4" width=200 height=auto> | <img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/974d1bf1-351f-443e-8922-dc646cbf1045" /> |
-|:--:|:--:|:--:|:--:|
-| **노현수** <br /> **PL** | **이호정** <br /> **PM** | **박준환** <br /> **팀장** | **남상호** <br /> **팀원** |
-| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jeong0403) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fipark) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Estacionales) |
-| [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [seehj@naver.com](mailto:seehj@naver.com) | [fipark2002@naver.com](mailto:fipark2002@naver.com) | [kebihoya@naver.com](mailto:kebihoya@naver.com) |
-| INFP | ENFJ | ISFP | INTJ |
+| **박준환** | **이호정** | **노현수** | **남상호** |
+|:---:|:---:|:---:|:---:|
+| <img src="https://avatars.githubusercontent.com/fipark" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/jeong0403" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/toosign00" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/Estacionales" width="150" height="150"> |
+| **팀장** | **PM** | **PL** | **팀원** |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fipark) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeong0403) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Estacionales) |
+| [fipark2002@naver.com](mailto:fipark2002@naver.com) | [seehjl@gmail.com](mailto:seehjl@gmail.com) | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [kebihoya@naver.com](mailto:kebihoya@naver.com) |
 
 <br />
 
