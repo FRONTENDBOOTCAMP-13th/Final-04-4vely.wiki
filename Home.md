@@ -20,7 +20,7 @@ README에서는 다루지 않은, 다음과 같은 요소들이 기록되어 있
 <br>
 이를 통해 누구나 반려 식물 문화를 자연스럽게 접하고 즐길 수 있도록 지원합니다.
 
-> [프로젝트 개요]() 
+> [프로젝트 개요](https://github.com/FRONTENDBOOTCAMP-13th/Final-04-4vely/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B0%9C%EC%9A%94) 
 
 <br>
 
