@@ -43,7 +43,7 @@
 </details>
 
 ## 🧑‍💻 개발 과정
-- [프로젝트 타임 테이블]()
+- [프로젝트 타임 테이블](https://github.com/FRONTENDBOOTCAMP-13th/Final-04-4vely/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%83%80%EC%9E%84-%ED%85%8C%EC%9D%B4%EB%B8%94)
 - [트러블 슈팅]()
 - [QA 보고서]()
 
