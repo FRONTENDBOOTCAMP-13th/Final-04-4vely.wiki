@@ -1,4 +1,29 @@
-# 사랑둥이(4vely) WIKI
+<div align="center">
+  <h1>사랑둥이(4vely)</h1>
+
+  [GreenMate 바로가기](https://final-04-4vely.vercel.app/) 
+
+</div>
+
+<br>
+
+<div align="center">
+  <h3>👥 팀원 소개</h3>  
+</div>
+
+<div align="center">
+
+| **박준환** | **이호정** | **노현수** | **남상호** |
+|:---:|:---:|:---:|:---:|
+| <img src="https://avatars.githubusercontent.com/fipark" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/jeong0403" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/toosign00" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/Estacionales" width="150" height="150"> |
+| **팀장** | **PM** | **PL** | **팀원** |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fipark) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeong0403) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Estacionales) |
+| [fipark2002@naver.com](mailto:fipark2002@naver.com) | [seehjl@gmail.com](mailto:seehjl@gmail.com) | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [kebihoya@naver.com](mailto:kebihoya@naver.com) |
+
+</div>
+
+<br />
+
 
 <br>
 
@@ -40,30 +65,9 @@ _README에서는 다루지 않은, 다음과 같은 요소들이 추가로 기�
 - 08/01(금) ~ 08/07(목)
 - 반응형, 리팩토링, QA 및 최종 배포
 
-
 <br>
 
-## 03. 팀 소개
-
-<h3>🥰 팀명</h3>
-
-<h1>사랑둥이(4vely)</h1>
-
-<h3>👥 팀원 소개</h3>  
-
-| **박준환** | **이호정** | **노현수** | **남상호** |
-|:---:|:---:|:---:|:---:|
-| <img src="https://avatars.githubusercontent.com/fipark" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/jeong0403" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/toosign00" width="150" height="150"> | <img src="https://avatars.githubusercontent.com/Estacionales" width="150" height="150"> |
-| **팀장** | **PM** | **PL** | **팀원** |
-| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fipark) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jeong0403) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/toosign00) | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Estacionales) |
-| [fipark2002@naver.com](mailto:fipark2002@naver.com) | [seehjl@gmail.com](mailto:seehjl@gmail.com) | [kevinsoo1014@gmail.com](mailto:kevinsoo1014@gmail.com) | [kebihoya@naver.com](mailto:kebihoya@naver.com) |
-
-<br />
-
-
-<br>
-
-## 04. 협업 과정
+## 03. 협업 과정
 
 팀원 간 커밋 컨벤션, 브랜치 전략, 이슈 관리, 팀 규칙 등 자세한 협업 규칙이 궁금하다면 아래 문서를 참고할 수 있습니다. 
 
@@ -91,7 +95,7 @@ _README에서는 다루지 않은, 다음과 같은 요소들이 추가로 기�
 
 <br>
 
-## 05. 개발 과정
+## 04. 개발 과정
 
 프로젝트 타임 테이블, 트러블 슈팅 등 프로젝트 과정을 기록한 문서입니다.  
 해당 내용은 아래 문서를 참고해주세요.
@@ -102,7 +106,7 @@ _README에서는 다루지 않은, 다음과 같은 요소들이 추가로 기�
 
 <br>
 
-## 06. 회의록
+## 05. 회의록
 
 데일리 스크럼, 스프린트 회의를 기록한 문서입니다. <br>
 해당 내용을 보시려면 아래 캘린더에서 원하시는 날짜를 선택해주세요.
