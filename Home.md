@@ -1,7 +1,7 @@
 <div align="center">
   <h1>사랑둥이(4vely)</h1>
 
-  [GreenMate 바로가기](https://final-04-4vely.vercel.app/) 
+  [🪴GreenMate 바로가기](https://final-04-4vely.vercel.app/) 
 
 </div>
 
